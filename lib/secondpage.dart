@@ -1,0 +1,25 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:routing/nav_button.dart';
+
+class SecondPage extends StatelessWidget {
+  const SecondPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Second Page"),
+        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
+      ),
+      body: const Center(
+        child: Column(
+          children: [
+            Text("This is Second Page"),
+            NavButton(label: "Go to Main Page", routeName: '/'),
+            NavButton(label: "Go to Third Page", routeName: '/page3'),
+          ],
+        ),
+      ),
+    );
+  }
+}
